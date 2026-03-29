@@ -1,0 +1,13 @@
+,,,,
+,Ann Return,Ann Vol,Sharpe,Max Drawdown
+Benchmark_EW,5.4237%,21.9505%,24.7089%,-67.3718%
+Benchmark_EW_NetTC,5.4193%,21.9505%,24.6886%,-67.3766%
+Price_Momentum_6M,3.7763%,14.7072%,25.6764%,-35.4407%
+Price_Momentum_6M_NetTC,3.6698%,14.7079%,24.9516%,-35.4756%
+Price_Momentum_6M_Hurdle_NetTC,3.2886%,14.3897%,22.8536%,-41.9209%
+Industry_Momentum_6M,1.7560%,14.0474%,12.5007%,-35.1022%
+Industry_Momentum_6M_NetTC,1.6414%,14.0479%,11.6845%,-35.9063%
+Industry_Momentum_6M_Hurdle_NetTC,1.1633%,13.5875%,8.5618%,-35.2910%
+High52W_Momentum,4.1250%,16.7909%,24.5667%,-50.3385%
+High52W_Momentum_NetTC,4.0333%,16.7910%,24.0205%,-50.4280%
+High52W_Momentum_Hurdle_NetTC,4.5023%,16.6489%,27.0425%,-49.5606%
